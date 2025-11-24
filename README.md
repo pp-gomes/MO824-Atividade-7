@@ -38,8 +38,8 @@ Contém as instâncias do CVRP usadas nos experimentos:
 * `instance4.vrp` → X-n401-k29
 * `instance5.vrp` → X-n502-k39
 * `instance6.vrp` → X-n613-k62
-* `instance7.vrp` → X-n701-k44 / X-n801-k40 (dependendo de como você nomeou)
-
+* `instance7.vrp` → X-n701-k44
+* `instance7.vrp` → X-n801-k40
 O formato segue o padrão TSPLIB/CVRPLIB: seções `NODE_COORD_SECTION`, `DEMAND_SECTION` e `DEPOT_SECTION`, com distâncias Euclidianas arredondadas.
 
 ### `resultados/`
@@ -48,7 +48,7 @@ Gerado automaticamente ao rodar o script. Contém, por exemplo:
 
 * `resultados_cvrp.csv`
 * `resultados_cvrp.xlsx`
-* `tabela_resultados.tex` (tabela pronta pra LaTeX)
+* `tabela_resultados.tex` 
 * `custos_por_instancia.png`
 * `veiculos_por_instancia.png`
 * `tempo_tabu_por_instancia.png`
@@ -64,7 +64,7 @@ Esses arquivos são usados na parte de **Resultados** e **Discussão** do relat�
 
   * `pandas`
   * `matplotlib`
-  * `openpyxl` (para exportar Excel)
+  * `openpyxl`
 
 Instalação rápida:
 
